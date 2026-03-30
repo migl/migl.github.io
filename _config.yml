@@ -1,6 +1,7 @@
 title: Miguel Renom
 email_obfuscated: hello [at] migl.dev
 description: Personal career website and work experience.
+repository: migl/migl
 theme: minima
 markdown: kramdown
 permalink: pretty

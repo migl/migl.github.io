@@ -1,6 +1,6 @@
 # Miguel Renom
 
-Jekyll website scaffold for GitHub Pages.
+Jekyll website for GitHub Pages.
 
 ## Local preview
 
@@ -8,9 +8,28 @@ Jekyll website scaffold for GitHub Pages.
 bundle exec jekyll serve
 ```
 
-## Docker run
+## Docker
+
+Build the image:
 
 ```bash
 docker build -t migl-jekyll-site .
-docker run --rm -p 4000:4000 -p 35729:35729 migl-jekyll-site
+```
+
+Run the site locally:
+
+```bash
+docker run --rm -p 4000:4000 -p 35729:35729 -v "$PWD":/site migl-jekyll-site
+```
+
+Then open `http://127.0.0.1:4000/`.
+
+## GitHub Pages
+
+This repo is configured for a user site at `https://migl.github.io/`.
+
+Expected repository name:
+
+```text
+migl.github.io
 ```
